@@ -5,5 +5,8 @@
 # Archivos de logs y cache (opcional)
 npm-debug.log
 .DS_Store
+.env
+.env/
+.env/*
 
 
