@@ -5,6 +5,13 @@
       "name": "MarketApplication",
       "request": "launch",
       "mainClass": "eco.market.MarketApplication",
+      "projectName": ""
+    },
+    {
+      "type": "java",
+      "name": "MarketApplication",
+      "request": "launch",
+      "mainClass": "eco.market.MarketApplication",
       "projectName": "market"
     },
     {
